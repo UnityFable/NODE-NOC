@@ -20,6 +20,8 @@
     "typescript": "^7.1.2"
   },
   "dependencies": {
-    "cron": "^5.0.1"
+    "cron": "^5.0.1",
+    "dotenv": "^18.0.10",
+    "env-var": "^8.0.0"
   }
 }
