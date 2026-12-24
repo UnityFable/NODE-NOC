@@ -1,0 +1,25 @@
+{
+  "name": "06-noc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx watch --clear-screen=false src/app.ts",
+    "build": "rimraf ./dist && tsc",
+    "start": "npm run build && node dist/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "rimraf": "^6.1.6",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "cron": "^5.0.1"
+  }
+}
