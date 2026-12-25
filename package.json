@@ -22,6 +22,7 @@
   "dependencies": {
     "cron": "^5.0.1",
     "dotenv": "^18.0.10",
-    "env-var": "^8.0.0"
+    "env-var": "^8.0.0",
+    "nodemailer": "^11.2.0"
   }
 }
